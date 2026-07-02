@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .my_container {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .col1 {
+            width: 25%;
+            background-color: red;
+        }
+
+        .col2 {
+            width: 25%;
+            background-color: black;
+        }
+
+        .col3 {
+            width: 25%;
+            background-color: blue;
+        }
+
+        .col4 {
+            width: 25%;
+            background-color: orange;
+        }
+
+        .col5 {
+            width: 100%;
+        }
+
+        @media only screen and (max-width: 600px) {
+            .my_container {
+                flex-direction: column;
+            }
+
+            .col1 {
+                width: 100%;
+                background-color: red;
+            }
+
+            .col2 {
+                width: 100%;
+                background-color: black;
+            }
+
+            .col3 {
+                width: 100%;
+                background-color: blue;
+            }
+
+            .col4 {
+                width: 100%;
+                background-color: orange;
+            }
+
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="my_container">
+
+        <div class="col1">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+            </ul>
+        </div>
+        <div class="col2">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+            </ul>
+        </div>
+        <div class="col3">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+            </ul>
+        </div>
+        <div class="col4">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+                <li><a href="">Home</a></li>
+            </ul>
+        </div>
+
+    </div>
+    <div class="my_container">
+        <div class="col5">
+            <div style="height: 60px; background-color: darkblue; color: white;">
+                Footer
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
